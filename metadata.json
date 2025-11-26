@@ -1,0 +1,5 @@
+{
+  "name": "CattleGuard-NG",
+  "description": "AI-Powered Early Warning System for Transboundary Cattle Diseases in Northern Nigeria. Features real-time risk heatmaps, predictive analytics, and bilingual (English/Hausa) SMS alerting.",
+  "requestFramePermissions": []
+}
